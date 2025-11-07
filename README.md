@@ -15,7 +15,7 @@ Professores, estudantes e redatores precisam confirmar rapidamente quais preposi
 ## Como executar localmente
 
 ```bash
-git clone https://github.com/<usuario>/regencia-verbal.git
+git clone https://github.com/heensuk/regencia-verbal.git
 cd regencia-verbal
 npm install
 npm run dev
@@ -58,8 +58,8 @@ Adicionar novos verbos é simples: basta inserir objetos válidos no array respe
 
 ## Site publicado
 
-- Repositório: https://github.com/<usuario>/regencia-verbal
-- GitHub Pages: https://<usuario>.github.io/regencia-verbal/
+- Repositório: https://github.com/heensuk/regencia-verbal
+- GitHub Pages: https://heensuk.github.io/regencia-verbal/
 
 ## Deploy automático (GitHub Pages)
 
