@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regência Verbal | Guia Interativo</title>
+  </head>
+  <body>
+    <header class="topo-site">
+      <div class="container topo-conteudo">
+        <p class="selo">Referência rápida</p>
+        <div>
+          <h1>Guia de Regência Verbal</h1>
+          <p class="subtitulo">
+            Consulte verbos essenciais do português, descubra suas regências e explore exemplos contextualizados.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" id="conteudo-principal">
+      <section class="painel-controles" aria-label="Ferramentas de busca e filtragem">
+        <div class="campo-busca">
+          <label for="busca-verbo">Buscar verbo</label>
+          <input
+            id="busca-verbo"
+            type="search"
+            name="busca-verbo"
+            placeholder="Digite um verbo ou parte dele"
+            autocomplete="off"
+            list="sugestoes-verbo"
+            aria-describedby="dica-busca"
+          />
+          <p id="dica-busca" class="dica">
+            Sugestões surgem automaticamente. A busca ignora acentos.
+          </p>
+          <datalist id="sugestoes-verbo"></datalist>
+        </div>
+        <fieldset class="filtros" id="filtros-classificacao" aria-label="Filtrar por classificação"></fieldset>
+      </section>
+
+      <section aria-live="polite" aria-label="Lista de verbos filtrados" class="grade-verbos" id="lista-verbos"></section>
+    </main>
+
+    <dialog id="modal-detalhe" aria-labelledby="titulo-detalhe" aria-modal="true">
+      <div class="modal-conteudo">
+        <button type="button" class="btn-fechar" data-fechar aria-label="Fechar detalhes">&times;</button>
+        <div id="detalhe-verbo"></div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
